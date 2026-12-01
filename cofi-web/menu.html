@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú | COFI Brunch &amp; Café</title>
+  <meta name="description" content="Menú de COFI: espresso bar, granos de especialidad, COFI Collection, matcha, hojicha, desayunos, brunch y postres.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">
+        <span class="logo-nombre">cofi.</span>
+        <span class="logo-sub">Brunch &amp; café de especialidad</span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-links">
+        <a href="menu.html" class="activo">Menú</a>
+        <a href="index.html#membresia">Membresía</a>
+        <a href="index.html#nosotros">Conoce COFI</a>
+        <a href="index.html#ubicacion">Encuéntranos</a>
+        <a href="suscripcion.html" class="btn btn-verde">Suscribirme</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="contenedor" style="padding-top:48px;padding-bottom:96px">
+    <div class="seccion-titulo">
+      <p class="eyebrow">¿Bruncheamooos?</p>
+      <h1 style="font-size:clamp(48px,6vw,68px)">Nuestro <em>menú.</em></h1>
+      <p class="texto-suave" style="max-width:640px">Café de especialidad, matcha, hojicha, brunch hecho al momento y postres de la casa. Las bebidas marcadas con <span class="etiqueta" style="margin-left:0">Membresía</span> están incluidas en todos los planes.</p>
+    </div>
+
+    <div class="pestanas" role="group" aria-label="Filtrar menú por categoría" style="margin-bottom:32px">
+      <button class="pestana activa" data-filtro="todo">Todo</button>
+      <button class="pestana" data-filtro="cafe">Café</button>
+      <button class="pestana" data-filtro="collection">COFI Collection</button>
+      <button class="pestana" data-filtro="hibridos">Híbridos</button>
+      <button class="pestana" data-filtro="matcha">Matcha y Hojicha</button>
+      <button class="pestana" data-filtro="otras">Otras bebidas</button>
+      <button class="pestana" data-filtro="desayunos">Desayunos</button>
+      <button class="pestana" data-filtro="todo-el-dia">Todo el día</button>
+      <button class="pestana" data-filtro="postres">Postres</button>
+    </div>
+
+    <div class="promo">
+      <div>
+        <small>Promo de hoy</small>
+        <h3>Latte + New York cookie</h3>
+        <p>Consulta disponibilidad en barra.</p>
+      </div>
+      <a href="suscripcion.html" class="btn btn-crema">Conoce la membresía</a>
+    </div>
+
+    <div class="categorias">
+      <section class="categoria " data-categoria="cafe">
+        <div class="categoria-cabeza"><h2>Espresso bar</h2><span class="categoria-nota">Granos de especialidad todo el día</span></div>
+          <div class="tipo-precio"><span>HOT</span><span>ICE</span></div>
+          <div class="item"><div><strong>Espresso</strong><span class="etiqueta">Membresía</span></div><span class="precios"><span>$50</span><span>—</span></span></div>
+          <div class="item"><div><strong>Americano corto</strong><span class="etiqueta">Membresía</span><p>180 ml, más concentrado</p></div><span class="precios"><span>$50</span><span>—</span></span></div>
+          <div class="item"><div><strong>Americano largo</strong><span class="etiqueta">Membresía</span><p>280 ml, más suave</p></div><span class="precios"><span>$50</span><span>$55</span></span></div>
+          <div class="item"><div><strong>Flat white</strong><span class="etiqueta">Membresía</span><p>150 ml</p></div><span class="precios"><span>$60</span><span>—</span></span></div>
+          <div class="item"><div><strong>Cappuccino</strong><span class="etiqueta">Membresía</span><p>190 ml</p></div><span class="precios"><span>$60</span><span>$65</span></span></div>
+          <div class="item"><div><strong>Latte</strong><span class="etiqueta">Membresía</span><p>280 ml</p></div><span class="precios"><span>$60</span><span>$65</span></span></div>
+          <div class="item"><div><strong>Cortado</strong><span class="etiqueta">Membresía</span><p>100 ml</p></div><span class="precios"><span>$50</span><span>—</span></span></div>
+          <p class="extra">Filtrados: V60, Origami, Kalita o Aeropress con el grano de especialidad que elijas.</p>
+      </section>
+
+      <section class="categoria ancha" data-categoria="cafe">
+        <div class="categoria-cabeza"><h2>Granos de especialidad</h2><span class="categoria-nota">Para filtrados</span></div>
+        <div class="granos">
+          <div class="grano"><strong>Gesha Natural</strong><span>Totutla, Puebla</span><span>Perfil: Frutal y floral</span><span>Proceso natural · Fam. García Sosa</span><b>$80</b></div>
+          <div class="grano"><strong>Bourbon Kenyano</strong><span>Antioquia, Colombia</span><span>Perfil: Floral</span><span>Proceso lavado · Jorge Cuéllar, Finca El Encanto</span><b>$85</b></div>
+          <div class="grano"><strong>Gesha Lavado</strong><span>Acevedo, Huila, Colombia</span><span>Perfil: Floral</span><span>Proceso lavado · Johan Vergara, Finca Las Flores</span><b>$85</b></div>
+          <div class="grano"><strong>Caturra Natural</strong><span>Chiapas</span><span>Perfil: Frutal y floral</span><span>Natural anaeróbico · Finca Don Rafa</span><b>$90</b></div>
+        </div>
+      </section>
+
+      <section class="categoria verde" data-categoria="collection">
+        <div class="categoria-cabeza"><h2>COFI Collection</h2><span class="categoria-nota">Incluida en Trío (1 a la semana) y Diario</span></div>
+          <div class="item"><div><strong>Pistacho Matcha</strong><p>Matcha y leche, arriba crema de pistache con pistache triturado.</p></div><span class="item-precio">$90</span></div>
+          <div class="item"><div><strong>Cold Brew Coco</strong><p>Cold brew, vainilla de agave y leche de coco.</p></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Honey Aerocano</strong><p>Espresso doble shakeado con miel y limón.</p></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Oat Vainilla Latte</strong><p>Leche de avena Oatly, cold brew y vainilla de agave.</p></div><span class="item-precio">$88</span></div>
+          <div class="item"><div><strong>Affogato Pistache</strong><p>Helado de vainilla, pistache triturado, crema de pistache y espresso doble.</p></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Nube de Coco</strong><p>Cold brew, trozos de coco, toque de vainilla y arriba nube de coco.</p></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Toffee Cold Brew</strong><p>Cold brew infusionado con canela, leche de avena y deslactosada, cold foam de caramelo toffee con almendra troceada.</p></div><span class="item-precio">$90</span></div>
+      </section>
+
+      <section class="categoria " data-categoria="hibridos">
+        <div class="categoria-cabeza"><h2>Híbridos</h2></div>
+          <div class="item"><div><strong>Espresso Tonic</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Cold Brew Tonic</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Cold Brew</strong><span class="etiqueta">Membresía</span><p>Infusión de café durante 24 horas en frío, servido a las rocas.</p></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Tónico Naranja</strong><span class="etiqueta">Membresía</span><p>Agua tónica, hielo, jugo de naranja y espresso o cold brew.</p></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Orange Black</strong><span class="etiqueta">Membresía</span><p>Miel, jugo de naranja y espresso.</p></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Cold Brew Mojito</strong><span class="etiqueta">Membresía</span><p>Limón, menta, jarabe de mojito, tónica y cold brew. Mojito de naranja +$5.</p></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Tonic de Maracuyá</strong><span class="etiqueta">Membresía</span><p>Agua tónica, concentrado de maracuyá y cold brew.</p></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Granizado</strong><span class="etiqueta">Membresía</span><p>Pregunta por los sabores disponibles.</p></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Noche Buena</strong><span class="etiqueta">Membresía</span><p>Jugo natural de arándano, toque de limón con miel, agua tónica y espresso.</p></div><span class="item-precio">$80</span></div>
+      </section>
+
+      <section class="categoria ancha" data-categoria="matcha">
+        <div class="categoria-cabeza"><h2>Matcha y Hojicha</h2></div>
+        <div class="columnas">
+        <div>
+          <p class="subtitulo">Matcha bar</p>
+          <div class="item"><div><strong>Matcha</strong><span class="etiqueta">Membresía</span><p>Dulce y cremoso.</p></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Matcha Ceremonial</strong><span class="etiqueta">Membresía</span><p>Matcha orgánico de origen japonés sin endulzantes.</p></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Matcha Mango</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Strawberry Matcha</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Matcha Twist</strong><span class="etiqueta">Membresía</span><p>Naranjada o limonada de matcha ceremonial.</p></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Horchata Matcha</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Matcha Coco Cloud</strong><p>Matcha, leche de coco, vainilla de agave, nube de coco y coco rallado.</p></div><span class="item-precio">$90</span></div>
+          <div class="item"><div><strong>Grinch Matcha</strong><p>Compota de frambuesa fresca, matcha ceremonial, leche de coco y deslactosada, foam de vainilla con frambuesa.</p></div><span class="item-precio">$90</span></div>
+        </div>
+        <div>
+          <p class="subtitulo">Hojicha bar</p>
+          <p class="categoria-nota">Té verde japonés tostado con notas a nuez y madera, suave, cero amargo y bajo en cafeína.</p>
+          <div class="item"><div><strong>Oatly Hojicha</strong><span class="etiqueta">Membresía</span><p>Leche de avena y hojicha.</p></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Akai Hoji</strong><p>Compota de fresa, leche de coco y hojicha.</p></div><span class="item-precio">$90</span></div>
+          <div class="item"><div><strong>Lavanda Hojicha</strong><span class="etiqueta">Membresía</span><p>Jarabe de lavanda con hojicha y leche.</p></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Mango Hojicha</strong><span class="etiqueta">Membresía</span><p>Hojicha, leche y compota de mango al fondo.</p></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Toffee Hojicha</strong><p>Leche de avena y deslactosada, caramelo toffee y cold foam con almendra troceada.</p></div><span class="item-precio">$90</span></div>
+        </div>
+        </div>
+      </section>
+
+      <section class="categoria ancha" data-categoria="otras">
+        <div class="categoria-cabeza"><h2>Otras bebidas</h2></div>
+        <div class="columnas">
+        <div>
+          <p class="subtitulo">Sin café</p>
+          <div class="item"><div><strong>Té Chai</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Coco Chai</strong><span class="etiqueta">Membresía</span><p>Leche de coco y chai con especias y vainilla.</p></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Chocomenta</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Chocolate COFI</strong><span class="etiqueta">Membresía</span><p>Base de cacao, azúcar, canela y almendra.</p></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Taro</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Kombucha</strong><span class="etiqueta">Membresía</span><p>Bebida fermentada de té, ligeramente efervescente.</p></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Hot Cacao</strong><span class="etiqueta">Membresía</span><p>Cacao natural, toque de almendra, canela y mazapán. Solo caliente.</p></div><span class="item-precio">$85</span></div>
+          <p class="subtitulo">Sugar free</p>
+          <div class="item"><div><strong>Cacao orgánico</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Matcha ceremonial</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Golden milk</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Hojicha</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$80</span></div>
+        </div>
+        <div>
+          <p class="subtitulo">Con café</p>
+          <div class="item"><div><strong>Horchata Latte</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Latte Caramelo</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Honey Latte</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Cacao Latte</strong><span class="etiqueta">Membresía</span><p>70% cacao, 30% azúcar y espresso doble.</p></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Vainilla Latte</strong><span class="etiqueta">Membresía</span><p>Vainilla sugar free +$5.</p></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Lavanda Latte</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Dirty Chai</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$85</span></div>
+          <div class="item"><div><strong>Cold Brew Vainilla</strong><span class="etiqueta">Membresía</span><p>Vainilla sugar free +$5.</p></div><span class="item-precio">$75</span></div>
+          <div class="item"><div><strong>Moka</strong><span class="etiqueta">Membresía</span></div><span class="item-precio">$80</span></div>
+          <p class="subtitulo">Refrescos</p>
+          <div class="item"><div><strong>Coca-Cola</strong></div><span class="item-precio">$48</span></div>
+          <div class="item"><div><strong>Agua mineral</strong></div><span class="item-precio">$55</span></div>
+          <div class="item"><div><strong>Limonada</strong></div><span class="item-precio">$65</span></div>
+          <div class="item"><div><strong>Naranjada</strong></div><span class="item-precio">$65</span></div>
+          <p class="extra">Leche vegetal +$13</p>
+        </div>
+        </div>
+      </section>
+
+      <section class="categoria ancha" data-categoria="desayunos">
+        <div class="categoria-cabeza"><h2>Desayunos</h2><span class="categoria-nota">Hasta las 2:00 pm</span></div>
+        <div class="columnas">
+        <div>
+          <div class="item"><div><strong>Omelette de cochinita</strong><p>Relleno de cochinita, con cebolla morada y habaneros.</p></div><span class="item-precio">$145</span></div>
+          <div class="item"><div><strong>Omelette de hongos</strong><p>Relleno de champiñones, bañado en salsa de hongos con queso cheddar.</p></div><span class="item-precio">$140</span></div>
+          <div class="item"><div><strong>Omelette verde</strong><p>Relleno de champiñones, espinaca y requesón.</p></div><span class="item-precio">$135</span></div>
+          <div class="item"><div><strong>Omelette chilaquiles</strong><p>Relleno de chilaquiles en la salsa de tu elección con queso, crema, cebolla morada y aguacate.</p></div><span class="item-precio">$135</span></div>
+          <div class="item"><div><strong>Enfrijoladas tradicionales</strong><p>Rellenas de pollo en salsa de frijol con crema, cebolla morada, queso y aguacate.</p></div><span class="item-precio">$140</span></div>
+          <div class="item"><div><strong>Huevos cazuela</strong><p>Huevos revueltos ahogados en salsa con queso Chiapas, cilantro, aguacate, frijoles, totopos y pan.</p></div><span class="item-precio">$140</span></div>
+        </div>
+        <div>
+          <div class="item"><div><strong>Tlacoyos ahogados</strong><p>En la salsa de tu elección con queso crema y cebolla. Elige pollo, cochinita o chorizo.</p></div><span class="item-precio">$150</span></div>
+          <div class="item"><div><strong>Enfrijoladas con chorizo</strong><p>En salsa de frijol con crema, cebolla morada, queso y aguacate.</p></div><span class="item-precio">$160</span></div>
+          <div class="item"><div><strong>Chilaquiles con pollo</strong><p>Totopos en la salsa de tu elección con queso, cebolla morada, aguacate, crema y pollo. Cambia a cochinita +$25.</p></div><span class="item-precio">$135</span></div>
+          <div class="item"><div><strong>Chilaquiles con cecina</strong></div><span class="item-precio">$170</span></div>
+          <div class="item"><div><strong>Enchiladas suizas</strong><p>Rellenas de pollo en salsa suiza con crema, cebolla morada y cheddar gratinado.</p></div><span class="item-precio">$140</span></div>
+          <div class="item"><div><strong>Enchiladas poblanas</strong><p>Rellenas de pollo en salsa de chile poblano con crema, elote, cebolla morada y cheddar gratinado.</p></div><span class="item-precio">$150</span></div>
+          <p class="extra">Agrega proteína: cochinita pibil +$25 · cecina +$40 · pollo +$20</p>
+        </div>
+        </div>
+      </section>
+
+      <section class="categoria ancha" data-categoria="todo-el-dia">
+        <div class="categoria-cabeza"><h2>Servido todo el día</h2></div>
+        <div class="columnas">
+        <div>
+          <p class="subtitulo">Dulce y toasts</p>
+          <div class="item"><div><strong>Pan francés</strong><p>Pan brioche con mantequilla, fresas, helado de vainilla y azúcar glass.</p></div><span class="item-precio">$120</span></div>
+          <div class="item"><div><strong>Nutella bites</strong><p>Bites de brioche rellenos de Nutella con fresas, canela y helado de vainilla.</p></div><span class="item-precio">$140</span></div>
+          <div class="item"><div><strong>Avo toast</strong><p>Masa madre, aguacate, huevo pochado, pimienta, aceite de oliva y pepitas.</p></div><span class="item-precio">$120</span></div>
+          <div class="item"><div><strong>Requesón toast</strong><p>Masa madre, aguacate, requesón con Philadelphia, huevo pochado y pepitas.</p></div><span class="item-precio">$130</span></div>
+          <div class="item"><div><strong>Salmón toast</strong><p>Masa madre, aguacate, Philadelphia, salmón al grill, tomate cherry y pepitas.</p></div><span class="item-precio">$160</span></div>
+          <div class="item"><div><strong>Bowl de frutas</strong><p>Fruta de temporada con yogurt natural, coco rallado y almendra. Yogurt de taro o matcha +$10.</p></div><span class="item-precio">$100</span></div>
+          <p class="subtitulo">Ensaladas</p>
+          <div class="item"><div><strong>Ensalada de serrano</strong><p>Espinaca, lechuga, manzana, jamón serrano, requesón, almendra y crutones.</p></div><span class="item-precio">$140</span></div>
+          <div class="item"><div><strong>Ensalada de pollo</strong><p>Espinaca, lechuga, cherry, requesón, cacahuates, aguacate, pollo asado y crutones.</p></div><span class="item-precio">$140</span></div>
+        </div>
+        <div>
+          <p class="subtitulo">Panes y sándwiches</p>
+          <div class="item"><div><strong>Chapata navideña</strong><p>Pierna horneada y adobada con cheddar, aguacate y mayonesa.</p></div><span class="item-precio">$140</span></div>
+          <div class="item"><div><strong>Croissant chipotle navideño</strong><p>Chipotle navideño relleno de panela, mayonesa y cheddar.</p></div><span class="item-precio">$140</span></div>
+          <div class="item"><div><strong>Hogaza de pollo</strong><p>Masa madre, aderezo de cilantro, pechuga asada, cheddar, aguacate y lechuga.</p></div><span class="item-precio">$140</span></div>
+          <div class="item"><div><strong>Chapata de cochinita pibil</strong><p>Masa madre con cochinita, costra de queso, aguacate y cebollitas con habanero.</p></div><span class="item-precio">$145</span></div>
+          <div class="item"><div><strong>Grilled cheese con tocino</strong><p>Pan brioche, cheddar gratinado, mantequilla y tocino.</p></div><span class="item-precio">$120</span></div>
+          <div class="item"><div><strong>Croissant jamón serrano</strong><p>Jamón serrano, manzana deshidratada y cheddar.</p></div><span class="item-precio">$130</span></div>
+          <div class="item"><div><strong>Chapata española</strong><p>Jamón serrano, pepperoni, lechuga, mayonesa y cheddar.</p></div><span class="item-precio">$150</span></div>
+          <div class="item"><div><strong>Hogaza mediterránea</strong><p>Masa madre, jamón serrano, pesto, manzana y espinaca.</p></div><span class="item-precio">$140</span></div>
+          <div class="item"><div><strong>Croissant jamón de pavo</strong><p>Jamón de pavo, mayonesa y cheddar gratinado.</p></div><span class="item-precio">$100</span></div>
+          <div class="item"><div><strong>Pizzandwich</strong><p>Pan brioche, salsa de tomate, cheddar y pepperoni.</p></div><span class="item-precio">$120</span></div>
+          <div class="item"><div><strong>Molletes</strong><p>Chapata, mantequilla, frijoles y cheddar. Jamón de pavo +$10 · cochinita +$30.</p></div><span class="item-precio">$110</span></div>
+          <p class="extra">Los panes y sándwiches se acompañan con papas de sal de mar.</p>
+        </div>
+        </div>
+      </section>
+
+      <section class="categoria " data-categoria="postres">
+        <div class="categoria-cabeza"><h2>Postres</h2></div>
+          <div class="item"><div><strong>New York cookie</strong><p>Pregunta por los sabores disponibles.</p></div><span class="item-precio">$50</span></div> 
+          <div class="item"><div><strong>Croissant con topping</strong><p>Relleno de Nutella o dulce de leche con fresas y azúcar glass.</p></div><span class="item-precio">$65</span></div> 
+          <div class="item"><div><strong>Tarta de guayaba</strong><p>Sablée de chocolate, mousse de guayaba con nuez y ganache de caramelo.</p></div><span class="item-precio">$100</span></div> 
+          <div class="item"><div><strong>Tarta vasca de vainilla</strong><p>Queso Philadelphia horneado con vainilla y compota de frutos rojos.</p></div><span class="item-precio">$95</span></div> 
+          <div class="item"><div><strong>Tiramisú de chai</strong><p>Base de brownie, mascarpone sabor chai y soletas en cold brew.</p></div><span class="item-precio">$100</span></div> 
+          <div class="item"><div><strong>Tiramisú de matcha</strong><p>Base de brownie, mascarpone sabor matcha y soletas en matcha.</p></div><span class="item-precio">$100</span></div> 
+          <div class="item"><div><strong>Olive cake</strong><p>Bizcocho de oliva con cítricos, ganache de chocolate blanco y compota de durazno.</p></div><span class="item-precio">$100</span></div>
+      </section>
+
+      <section class="categoria " data-categoria="postres">
+        <div class="categoria-cabeza"><h2>Pa’ picar</h2></div>
+          <div class="item"><div><strong>Papas de sal de mar</strong></div><span class="item-precio">$60</span></div>
+          <div class="item"><div><strong>Malangas</strong></div><span class="item-precio">$50</span></div>
+          <div class="item"><div><strong>Tablita pa’ picar</strong><p>Jamón serrano, pepperoni, cheddar, cherry, arándanos y almendras con hogaza de masa madre.</p></div><span class="item-precio">$160</span></div>
+          <div class="item"><div><strong>Mix de botanas</strong><p>Chips, malangas y cacahuates con salsas negras, salsa botanera y limón.</p></div><span class="item-precio">$80</span></div>
+          <div class="item"><div><strong>Bote de salsa macha de la casa</strong></div><span class="item-precio">$50</span></div>
+      </section>
+    </div>
+
+    <div class="banner-cafe" style="margin-top:56px">
+      <div style="max-width:620px">
+        <h2>¿Vienes seguido? <em>Ahorra con tu membresía.</em></h2>
+        <p>Paga una vez al mes y pasa por tu bebida 2, 3 o 5 días a la semana, desde $60 por bebida.</p>
+      </div>
+      <div class="botones">
+        <a href="suscripcion.html" class="btn btn-crema">Ver planes</a>
+        <a href="https://www.instagram.com/cofi.mx_/" class="btn btn-borde-claro" target="_blank" rel="noopener">Escríbenos por Instagram</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-grid">
+      <div>
+        <span class="logo-nombre">cofi.</span>
+        <p class="footer-desc">Brunch &amp; café de especialidad. Av. 15 Pte. 104, El Carmen, Centro Histórico, Puebla.</p>
+      </div>
+      <div class="footer-cols">
+        <div><strong>Sitio</strong><a href="menu.html">Menú</a><a href="index.html#membresia">Membresía</a><a href="index.html#ubicacion">Ubicación</a></div>
+        <div><strong>Síguenos</strong><a href="https://www.instagram.com/cofi.mx_/" target="_blank" rel="noopener">Instagram</a><a href="mailto:cofibrunchmx@gmail.com">Correo</a></div>
+      </div>
+    </div>
+    <div class="contenedor"><p class="footer-copy">© <span class="anio">2026</span> COFI · #CoficitoTime</p></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

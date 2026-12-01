@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suscríbete | Membresía COFI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">
+        <span class="logo-nombre">cofi.</span>
+        <span class="logo-sub">Brunch &amp; café de especialidad</span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-links">
+        <a href="menu.html">Menú</a>
+        <a href="index.html#membresia">Membresía</a>
+        <a href="index.html#nosotros">Conoce COFI</a>
+        <a href="index.html#ubicacion">Encuéntranos</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="contenedor" style="padding-top:32px;padding-bottom:96px">
+
+    <!-- Paso 1: formulario -->
+    <section id="paso-formulario">
+      <div class="seccion-titulo">
+        <p class="eyebrow">Paso 1 de 2 · Membresía COFI</p>
+        <h1 style="font-size:clamp(40px,5vw,56px)">Elige tu plan y <em>tus datos.</em></h1>
+      </div>
+
+      <form id="form-suscripcion" class="suscripcion-grid" novalidate>
+        <div class="formulario">
+          <fieldset>
+            <legend>¿Cuántos días a la semana vienes?</legend>
+            <div class="opciones-plan">
+              <label class="opcion-plan">
+                <input type="radio" name="plan" value="duo">
+                <span><b>Cofi Dúo</b><small>2 días a la semana</small><em>$560/mes</em></span>
+              </label>
+              <label class="opcion-plan">
+                <input type="radio" name="plan" value="trio" checked>
+                <span><b>Cofi Trío</b><small>3 días a la semana</small><em>$780/mes</em></span>
+              </label>
+              <label class="opcion-plan">
+                <input type="radio" name="plan" value="diario">
+                <span><b>Cofi Diario</b><small>5 días a la semana</small><em>$1,200/mes</em></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="campos">
+            <label class="campo">Nombre completo
+              <input type="text" name="nombre" placeholder="Mariana López" required autocomplete="name">
+            </label>
+            <label class="campo">Correo electrónico
+              <input type="email" name="correo" placeholder="tu@correo.com" required autocomplete="email">
+            </label>
+            <label class="campo">WhatsApp
+              <input type="tel" name="telefono" placeholder="222 000 0000" autocomplete="tel">
+            </label>
+            <label class="campo">Fecha de cumpleaños
+              <input type="date" name="cumple">
+            </label>
+            <label class="campo">Bebida favorita
+              <select name="bebida">
+                <option>Latte</option>
+                <option>Americano</option>
+                <option>Cappuccino</option>
+                <option>Flat white</option>
+                <option>Cold Brew</option>
+                <option>Matcha</option>
+                <option>Matcha Mango</option>
+                <option>Oatly Hojicha</option>
+                <option>Dirty Chai</option>
+                <option>Taro</option>
+              </select>
+            </label>
+            <label class="campo">Leche
+              <select name="leche">
+                <option>Entera</option>
+                <option>Deslactosada</option>
+                <option>Avena</option>
+                <option>Coco</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="caja-pago">
+            <strong>Forma de pago</strong>
+            <label class="campo">Paga tu primer mes en tu primera visita
+              <select name="pago">
+                <option>Tarjeta de débito o crédito</option>
+                <option>Efectivo</option>
+                <option>Transferencia</option>
+              </select>
+            </label>
+            <label class="check">
+              <input type="checkbox" name="terminos" required>
+              Acepto los términos de la membresía y el cobro mensual automático.
+            </label>
+          </div>
+        </div>
+
+        <aside class="resumen">
+          <p class="eyebrow">Tu resumen</p>
+          <span class="resumen-nombre" id="resumen-nombre">Cofi Trío</span>
+          <span class="resumen-dias" id="resumen-dias">3 días a la semana · 12 bebidas al mes</span>
+          <ul id="resumen-beneficios"></ul>
+          <div class="resumen-total"><span>Total mensual</span><b id="resumen-precio">$780</b></div>
+          <button type="submit" class="btn btn-pistache" id="btn-confirmar">Confirmar suscripción</button>
+          <p class="mensaje-error" id="mensaje-error" role="alert"></p>
+          <p class="resumen-nota">Al confirmar te llegará un correo de <strong>cofibrunchmx@gmail.com</strong> con tu código QR y los detalles de tu plan.</p>
+        </aside>
+      </form>
+    </section>
+
+    <!-- Paso 2: confirmación -->
+    <section id="paso-confirmacion" class="confirmacion" hidden>
+      <div class="confirmacion-texto">
+        <div class="palomita">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>
+        </div>
+        <p class="eyebrow">Paso 2 de 2 · Listo</p>
+        <h1>¡Bienvenid@ a <em id="conf-plan">Cofi Trío</em>, <span id="conf-nombre">Mariana</span>!</h1>
+        <p class="texto-suave">Tu membresía quedó registrada y se activa con tu primer pago en barra. Te enviamos un correo de confirmación a <strong id="conf-correo">tu@correo.com</strong> desde <strong>cofibrunchmx@gmail.com</strong> con tu código QR y los detalles de tu plan.</p>
+        <p style="font-size:14px;color:var(--cafe-suave)">¿No lo ves? Revisa tu carpeta de spam o promociones.</p>
+        <div class="botones">
+          <a href="menu.html" class="btn btn-verde">Ver el menú</a>
+          <a href="index.html" class="btn btn-borde">Volver al inicio</a>
+        </div>
+      </div>
+
+      <div class="tarjeta-miembro">
+        <span class="logo-nombre">cofi.</span>
+        <img class="qr" id="conf-qr" src="" alt="Código QR de tu membresía">
+        <div class="tarjeta-datos">
+          <span>Plan</span><strong id="conf-plan-2">Cofi Trío</strong>
+          <span>Visitas</span><strong id="conf-dias">3 por semana</strong>
+          <span>Próximo cobro</span><strong id="conf-cobro">—</strong>
+          <span>No. de miembro</span><strong id="conf-miembro">—</strong>
+        </div>
+        <small>Muestra este QR en barra cada vez que vengas.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-grid">
+      <div>
+        <span class="logo-nombre">cofi.</span>
+        <p class="footer-desc">Brunch &amp; café de especialidad. Av. 15 Pte. 104, El Carmen, Centro Histórico, Puebla.</p>
+      </div>
+      <div class="footer-cols">
+        <div><strong>Sitio</strong><a href="menu.html">Menú</a><a href="index.html#membresia">Membresía</a><a href="index.html#ubicacion">Ubicación</a></div>
+        <div><strong>Síguenos</strong><a href="https://www.instagram.com/cofi.mx_/" target="_blank" rel="noopener">Instagram</a><a href="mailto:cofibrunchmx@gmail.com">Correo</a></div>
+      </div>
+    </div>
+    <div class="contenedor"><p class="footer-copy">© <span class="anio">2026</span> COFI · #CoficitoTime</p></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

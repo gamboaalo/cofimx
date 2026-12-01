@@ -1,0 +1,13 @@
+Pongan aquí las fotos con EXACTAMENTE estos nombres (en minúsculas, formato .jpg):
+
+  hero.jpg           Foto principal del inicio (latte art o la barra). Vertical, mín. 900 px de alto.
+  latte.jpg          Latte de la casa
+  matcha-mango.jpg   Matcha mango
+  chilaquiles.jpg    Chilaquiles COFI
+  tarta.jpg          Tarta de frambuesa y pistache
+  espacio.jpg        El espacio de la cafetería
+  arte.jpg           Ilustración / obra del artista local
+
+Mientras una foto no exista, la página muestra un cuadro de color con el nombre del archivo que falta.
+Si quieren usar otro nombre o formato (.png, .webp), cámbienlo también en index.html.
+Tip: compriman las fotos en https://squoosh.app para que la página cargue rápido.
